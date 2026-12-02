@@ -12,6 +12,7 @@
    C_DMSEX
    C_DMGENDER
    ```
+   Any data dictionary with the variable name at column index 5 and the description at index 1 works, e.g. `backhome_dd.csv` with `B_` names.
 2. Suffix the variable descriptions and write to new file:
 
    `python var-desc.py -dd <data_dictionary>.csv <variable_list>.csv`
